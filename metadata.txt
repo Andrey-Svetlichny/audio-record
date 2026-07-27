@@ -1,0 +1,6 @@
+;FFMETADATA1
+title=<Put Title Here>
+artist=<Put Artist Here> 
+album=<Album>
+track=1
+date=2026
