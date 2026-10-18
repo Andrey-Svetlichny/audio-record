@@ -87,21 +87,26 @@ python make_subtitles.py
 
 ```bash
 # 1. Start recording (leave running for the duration of the lecture)
-./record.sh
+./1-record.sh
 
 # 2. Once done, join all the hourly chunks
-./concat_flac.sh
+./2-concat_flac.sh
 
 # 3. Fill in metadata.txt with the real title/artist/album
 
 # 4. Trim silence, compress, and tag the final file
-./prepare_audio.sh
+./3-prepare_audio.sh
 # Result: joined.m4a
 
 # 5. (Optional) Transcribe to subtitles
 python make_subtitles.py
 # Result: joined.model-medium.srt
 ```
+## Monitoring during recording
+```
+sox -V3 -t coreaudio "Portable Grand" -c 2 -t coreaudio default
+```
+
 
 ## Design notes
 
